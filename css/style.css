@@ -1,0 +1,81 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: blanchedalmond;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    padding: 10px;
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(to bottom, #ecf6f9, #85c1d5) ;
+}
+
+main{
+    margin-top: 15px;
+}
+.photo{
+    height: 500px;
+    /* border: solid thin red; */
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    ;
+
+
+}
+
+.photo img{
+    height: 100%;
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.init{
+    background: linear-gradient(to bottom, #ecf6f9, #85c1d5) ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border: solid thin blue; */
+    gap: 30px;
+    height: 300px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.ingreso button{
+    text-align: center;
+    background-color: rgb(0, 126, 167);
+    height: 28px;
+    width: 200px;
+    border-radius: 15px;
+    outline: none;
+    border: none;
+    color: #FFFFFF;
+    font-size: 15px;
+
+}
+
+
+.registro button{
+    background-color: #ffffff; 
+    height: 28px;
+    width: 200px;
+    border-radius: 15px;
+    outline: none;
+    border: none;
+    color: #021450;
+    font-size: 15px;
+}
+
+
+#invitado{
+    font-size: 12px;
+    color: #021450;
+}
